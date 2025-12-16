@@ -1,12 +1,10 @@
 import random
 from config import MIN_NUMBER, MAX_NUMBER, MAX_ATTEMPTS
 from massages import *
-
 class GuessNumberGame:
     def __init__(self):
         self.secret_number = 0
         self.attempts = 0
-    
     def generate_number(self):
 #        "Генерация случайного числа"
         self.secret_number = random.randint(MIN_NUMBER, MAX_NUMBER)
@@ -20,7 +18,6 @@ class GuessNumberGame:
             return TOO_HIGH
         else:
             return WIN
-    
     def start(self):
 #        "Основной игровой цикл"
         self.generate_number()
